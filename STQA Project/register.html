@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - COVID-19 Information Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🦠 COVID-19 Info</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="comments.html">Comments</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="form-container">
+            <h1>User Registration</h1>
+            <form id="registerForm" action="php/register.php" method="POST">
+                <div class="form-group">
+                    <label for="username">Username *</label>
+                    <input type="text" id="username" name="username" required>
+                    <small>3-20 characters, alphanumeric and underscores only</small>
+                    <span class="error-message" id="usernameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                    <small>Valid email format required</small>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password *</label>
+                    <input type="password" id="password" name="password" required>
+                    <small>Minimum 8 characters, at least one uppercase, one lowercase, one number, and one special character</small>
+                    <span class="error-message" id="passwordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password *</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required>
+                    <span class="error-message" id="confirmPasswordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                    <small>2-50 characters, letters and spaces only</small>
+                    <span class="error-message" id="fullNameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                    <small>10 digits, optional country code</small>
+                    <span class="error-message" id="phoneError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" min="1" max="120">
+                    <span class="error-message" id="ageError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address" rows="3"></textarea>
+                    <span class="error-message" id="addressError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <input type="text" id="city" name="city">
+                    <span class="error-message" id="cityError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="state">State</label>
+                    <input type="text" id="state" name="state">
+                    <span class="error-message" id="stateError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country</label>
+                    <input type="text" id="country" name="country">
+                    <span class="error-message" id="countryError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="healthStatus">Current Health Status</label>
+                    <select id="healthStatus" name="healthStatus">
+                        <option value="">Select Status</option>
+                        <option value="Healthy">Healthy</option>
+                        <option value="Recovered">Recovered</option>
+                        <option value="Infected">Infected</option>
+                        <option value="Quarantined">Quarantined</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="vaccinationStatus">Vaccination Status</label>
+                    <select id="vaccinationStatus" name="vaccinationStatus">
+                        <option value="">Select Status</option>
+                        <option value="Not Vaccinated">Not Vaccinated</option>
+                        <option value="Partially Vaccinated">Partially Vaccinated</option>
+                        <option value="Fully Vaccinated">Fully Vaccinated</option>
+                        <option value="Booster Received">Booster Received</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn">Register</button>
+            </form>
+            <p style="text-align: center; margin-top: 20px;">
+                Already have an account? <a href="login.html">Login here</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 COVID-19 Information Portal. Stay Safe, Stay Healthy!</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+

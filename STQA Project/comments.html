@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments - COVID-19 Information Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🦠 COVID-19 Info</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="comments.html">Comments</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Comments & Discussions</h1>
+        
+        <div class="comment-form">
+            <h2>Add Your Comment</h2>
+            <form id="commentForm" action="php/comments.php" method="POST">
+                <div class="form-group">
+                    <label for="commentUsername">Your Username *</label>
+                    <input type="text" id="commentUsername" name="username" required>
+                    <span class="error-message" id="commentUsernameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="commentText">Your Comment *</label>
+                    <textarea id="commentText" name="commentText" rows="5" required></textarea>
+                    <small>Minimum 10 characters, maximum 500 characters</small>
+                    <span class="error-message" id="commentTextError"></span>
+                </div>
+
+                <button type="submit" class="btn">Post Comment</button>
+            </form>
+        </div>
+
+        <div class="comments-section">
+            <h2>Recent Comments</h2>
+            <div id="commentsContainer">
+                <!-- Comments will be loaded here via JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 COVID-19 Information Portal. Stay Safe, Stay Healthy!</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Load comments on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadComments();
+        });
+    </script>
+</body>
+</html>
+
